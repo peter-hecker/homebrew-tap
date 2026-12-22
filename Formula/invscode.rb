@@ -1,27 +1,27 @@
 class Invscode < Formula
   desc "Fast, lightweight terminal code editor (TUI) in Rust with VS Code ergonomics"
   homepage "https://peter-hecker.github.io/invscode/"
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     on_arm do
       url "https://github.com/peter-hecker/invscode/releases/download/v#{version}/invscode-v#{version}-aarch64-apple-darwin.tar.gz"
-      sha256 "aae0b44ba8003a5eed606d06b7a8755c8a2441985ad310bdcb94126644f217be"
+      sha256 "3cacf5a387a6602caaf5edca70c3c1edd5294a1ff25804c6be4ca496b40d4472"
     end
     on_intel do
       url "https://github.com/peter-hecker/invscode/releases/download/v#{version}/invscode-v#{version}-x86_64-apple-darwin.tar.gz"
-      sha256 "ea0a5159793014ffd3ba6e2b7ef3866b57a49794c5c08a7f1e549ebb4a9b1ebd"
+      sha256 "90b2fc445599a6054a191054491950ef4054d48a04c0ebee381afbce502ebd58"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/peter-hecker/invscode/releases/download/v#{version}/invscode-v#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ace17e4478518012b5d6d01eac14ad2a54738f2438fb7319d26cbd5e06edfb2d"
+      sha256 "d7c6cdac7ad41300ef691a7340e376964f60137b0548a536b719bb1092f07ff2"
     end
     on_intel do
       url "https://github.com/peter-hecker/invscode/releases/download/v#{version}/invscode-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "981c57ec01c1b3d63543fb951ec97efe80d295744a3d52b149032c03b2f7ea47"
+      sha256 "e94f65fff57f0be24d0aaf23e0e7e1051492268840efbcc9436350e08159ee66"
     end
   end
 
